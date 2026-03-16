@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage</title>
+    <link rel="stylesheet" href="storage.css">
+</head>
+<body>
+   <section>
+     <form action="">
+    <input type="text" id="nom" placeholder="nom">
+    <input type="text" id="prenom" placeholder="prenom">
+    <input type="text" id="adresse" placeholder="adresse">
+    <input type="email" id="email" placeholder="email">
+    <div>
+    <button type="submit" >Envoyer</button>
+
+    </div>
+    
+    </form>
+  
+   
+   </section>
+    <table>
+        <thead>
+            <th>Nom</th>
+            <th>Prenom</th>
+            <th>Adresse</th>
+            <th>Email</th>
+        </thead>
+        
+        <tbody id="tabledata">
+        </tbody>
+    </table>
+     <section>
+     <form action="" id="update">
+    <input type="text" id="Up_nom" placeholder="nom">
+    <input type="text" id="Up_prenom" placeholder="prenom">
+    <input type="text" id="Up_adresse" placeholder="adresse">
+    <input type="email" id="Up_email" placeholder="email">
+    <div>
+    <button onclick="update()">modifier</button>
+
+    </div>
+    
+    </form>
+  
+   
+   </section>
+<script src="stockagedonee.js"></script>
+</body>
+</html>

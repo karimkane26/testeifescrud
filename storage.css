@@ -1,0 +1,65 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    position: relative;
+
+}
+
+section {
+    max-width: 600px;
+    margin: auto;
+    margin-top: 50px;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 5px 10px 10px lightgray;
+}
+section form{
+    display: flex;
+    flex-direction: column;
+}
+
+section form input{
+    padding: 10px;
+    margin-bottom: 10px;
+
+}
+
+section form button{
+    padding: 10px;
+    width: 90%;
+    background-color: #003049;
+    color: rgb(128, 121, 121);
+}
+
+table{
+    border: 1px solid ;
+    margin: auto;
+    margin-top: 50px
+}
+
+.normal {
+    padding: 10px;
+    /* width: 90%; */
+    background-color: #003049;
+    color: rgb(128, 121, 121);
+    cursor: pointer;
+}
+
+.delete {
+    padding: 10px;
+    /* width: 90%; */
+    background-color: #9c1017;
+    color: rgb(128, 121, 121);
+    cursor: pointer;
+}
+
+
+section form#update{
+    position: absolute;
+    top: 0;
+    left: 80%;
+    top: 100px;
+}
